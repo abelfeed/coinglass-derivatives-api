@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abelfeed-coinglass"
+version = "0.1.1"
+description = "Lightweight Python client & CLI for CoinGlass crypto derivatives data (Funding Rates, Open Interest, Liquidations, Long/Short, Spot RSI, Bitcoin ETFs) via Apify."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["apify-client>=1.8.0"]
+keywords = ["coinglass", "crypto", "derivatives", "funding-rate", "open-interest", "liquidations", "bitcoin-etf", "apify", "mcp"]
+
+[project.scripts]
+coinglass-fetch = "abelfeed_coinglass.cli:main"
+
+[project.urls]
+Homepage = "https://apify.com/abelfeed/coinglass-derivatives-fast-api"
+Repository = "https://github.com/abelfeed/coinglass-derivatives-api"
