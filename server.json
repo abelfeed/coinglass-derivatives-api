@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.abelfeed/coinglass-derivatives",
+  "title": "Abelfeed Coinglass Derivatives MCP",
+  "description": "Real-time Coinglass crypto derivatives: funding rates, open interest, liquidations via Apify.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/abelfeed/coinglass-derivatives-api",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=abelfeed/coinglass-derivatives-fast-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in format: Bearer apify_api_...",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
