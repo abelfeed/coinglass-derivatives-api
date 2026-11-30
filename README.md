@@ -4,6 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/abelfeed-coinglass.svg)](https://pypi.org/project/abelfeed-coinglass/)
 [![Python](https://img.shields.io/pypi/pyversions/abelfeed-coinglass.svg)](https://pypi.org/project/abelfeed-coinglass/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Glama MCP Score](https://glama.ai/mcp/servers/abelfeed/coinglass-derivatives-api/badges/score.svg)](https://glama.ai/mcp/servers/abelfeed/coinglass-derivatives-api)
 
 Open-source Python client, CLI (`coinglass-fetch`), and Model Context Protocol (MCP) manifest for querying CoinGlass public crypto derivatives and Bitcoin ETF datasets.
 
